@@ -1,9 +1,9 @@
 ---
-date: 28 december 2026
+date: 2026-12-29T22:00:00+07:00
 title: "Aggregations $sort"
 group: "MongoDB"
 sorts: 12
-terms: "programing"
+terms: "database"
 owner: Annisa Putri
 description: "Cara mengurutkan document di MongoDB"
 ---
