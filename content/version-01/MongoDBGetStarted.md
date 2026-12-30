@@ -18,20 +18,25 @@ db merujuk ke basis data yang sedang dipakai, posts adalah collection, dan find(
 ## Example
 
 ###  Example 1
+```
 db.posts.find({ category: "News" })
-
+```
 ###  Example 2
+```
 db.posts.find({ title: "Post Title 1" })
-
+```
 ###  Example 3
+```
 db.posts.find({ likes: 1 })
-
+```
 ###  Example 4
+```
 db.posts.find({ body: "Body of post." })
-
+```
 ###  Example 5
+```
 db.posts.find({ category: "News", likes: 1 })
-
+```
 ## Security and Privacy
 Akses dibuka dengan membuat pengguna database dan mendaftarkan alamat IP. Sebaiknya daftarkan hanya IP yang diperlukan, gunakan kata sandi kuat, dan jangan menaruh kredensial di kode yang dibagikan. Dokumen yang memuat data pribadi perlu dibatasi aksesnya.
 
@@ -40,10 +45,11 @@ MongoDB berbasis dokumen, berformat BSON, mengelompokkan data dalam collection, 
 
 ## Spesifications
 
-Contain of information about technology spesification
+tidak berlaku untuk pembahasan ini
 
 ## Compability
-Struktur dokumennya serupa objek JSON. W3Schools juga mencantumkan materi driver MongoDB, termasuk Node.js, dan menyebut Amazon DocumentDB sebagai layanan yang kompatibel dengan MongoDB.
+|Struktur dokumennya serupa objek JSON. W3Schools juga mencantumkan materi driver MongoDB, termasuk Node.js, dan menyebut Amazon DocumentDB sebagai layanan yang kompatibel dengan MongoDB|
+|---|
 
 ## Reference
 W3Schools. (n.d.). MongoDB tutorial. https://www.w3schools.com/mongodb/index.php
