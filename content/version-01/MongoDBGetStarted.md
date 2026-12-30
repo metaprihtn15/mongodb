@@ -3,7 +3,7 @@ date: 2026-12-24T09:00:00+07:00
 title: "Get Started"
 group: "MongoDB"
 sorts: 14
-terms: "programing"
+terms: "query language"
 owner: Ainun Naila Nafhat 
 description: "penjelan awal tentang bahasa mongodb"
 ---
